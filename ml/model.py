@@ -1,7 +1,7 @@
 import pickle
 from sklearn.metrics import fbeta_score, precision_score, recall_score
 from ml.data import process_data
-import sklearn.ensemble import RandomForestClassifier
+from sklearn.ensemble import RandomForestClassifier
 
 
 # Optional: implement hyperparameter tuning.
@@ -22,7 +22,7 @@ def train_model(X_train, y_train):
     """
     model = RandomForestClassifier(
         n_estimators=100,
-        max_depths=15,
+        max_depth=15,
         random_state=42,
         n_jobs=-1
     )
