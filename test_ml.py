@@ -10,7 +10,7 @@ from ml.data import process_data
 from ml.model import compute_model_metrics, inference, train_model
 
 PROJECT_PATH = os.path.dirname(os.path.abspath(__file__))
-DATA_PATH = data_path = os.path.join(PROJECT_PATH, "data", "census.csv")
+DATA_PATH = os.path.join(PROJECT_PATH, "data", "census.csv")
 
 CAT_FEATURES = [
     "workclass",
