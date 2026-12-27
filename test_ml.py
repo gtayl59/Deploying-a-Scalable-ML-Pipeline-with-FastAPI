@@ -33,7 +33,7 @@ def test_train_model():
         data,
         categorical_features=CAT_FEATURES,
         label="salary",
-        training=True    
+        training=True
     )
 
     # use the train_model function to train the model on the test dataset
@@ -55,7 +55,7 @@ def test_train_model():
 def test_compute_model_metrics():
     """
     check that computer_model_metrics returns the correct values when hard coded values are supplied
-    we're mostly checking that the parameters are being submitted and returned in the correct order 
+    we're mostly checking that the parameters are being submitted and returned in the correct order
     """
     # truth is the actual - preds is the prediction
     truth = np.array([1, 1, 1, 1, 0, 0])
@@ -85,7 +85,7 @@ def test_train_split_size():
         train,
         categorical_features=CAT_FEATURES,
         label="salary",
-        training=True    
+        training=True
     )
 
     X_test, y_test, _, _ = process_data(

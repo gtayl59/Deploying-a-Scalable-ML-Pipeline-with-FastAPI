@@ -43,7 +43,7 @@ X_train, y_train, encoder, lb = process_data(
     train,
     categorical_features=cat_features,
     label="salary",
-    training=True    
+    training=True
 )
 
 X_test, y_test, _, _ = process_data(
@@ -67,7 +67,7 @@ save_model(encoder, encoder_path)
 # load the model
 model = load_model(
     model_path
-) 
+)
 
 # use the inference functiom to run the model inferences on the test dataset.
 preds = inference(model, X_test)
